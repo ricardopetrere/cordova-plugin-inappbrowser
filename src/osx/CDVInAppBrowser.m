@@ -82,7 +82,7 @@
 
 - (void)openInSystem:(NSURL*)url
 {
-    [[NSWorkspace sharedWorkspace] openURL:url];
+    [[NSWorkspace sharedWorkspace] openURL:url options:@{} completionHandler:nil];
 }
 
 @end

@@ -20,6 +20,9 @@
 -->
 # Release Notes
 
+### 3.2.1 (Aug 22, 2025)
+Correcting the usage of UIApplication openURL for iOS 10+
+
 ### 3.2.0 (Jan 04, 2020)
 * [GH-503](https://github.com/apache/cordova-plugin-inappbrowser/pull/503) Defensive code to prevent NULL reference exceptions for async
 * [GH-584](https://github.com/apache/cordova-plugin-inappbrowser/pull/584) Add compile-time decision for disabling UIWebView

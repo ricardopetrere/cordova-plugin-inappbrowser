@@ -386,7 +386,7 @@ static CDVWKInAppBrowser* instance = nil;
 - (void)openInSystem:(NSURL*)url
 {
     [[NSNotificationCenter defaultCenter] postNotification:[NSNotification notificationWithName:CDVPluginHandleOpenURLNotification object:url]];
-    [[UIApplication sharedApplication] openURL:url];
+    [[UIApplication sharedApplication] openURL:url options:@{} completionHandler:nil];
 }
 
 - (void)loadAfterBeforeload:(CDVInvokedUrlCommand*)command
